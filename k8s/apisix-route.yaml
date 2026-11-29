@@ -2,6 +2,7 @@ apiVersion: apisix.apache.org/v2
 kind: ApisixRoute
 metadata:
   name: mi-app-route
+  namespace: mi-app
 spec:
   http:
     - name: mi-app

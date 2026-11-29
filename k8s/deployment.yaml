@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: mi-app
+  namespace: mi-app
   labels:
     app: mi-app
 spec:
