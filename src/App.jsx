@@ -9,7 +9,7 @@ function App() {
 
   return (
     <div>
-      <h1>TEST DEVOPS ya desplegado</h1>
+      <h1>TEST DEVOPS ya con app lens con apisix</h1>
     </div>
   )
 }
