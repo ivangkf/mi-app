@@ -6,8 +6,7 @@ metadata:
   labels:
     app: mi-app-lb
   annotations:
-    appVersion: "1.0.0"
-    description: "Deploy con TEST DEVOPS CON NAMESPACE V 1.0.1"
+    kubernetes.io/change-cause: "imagen 1.0.2"
 spec:
   replicas: 1
   selector:
@@ -20,4 +19,4 @@ spec:
     spec:
       containers:
         - name: mi-app
-          image: miappacrjoseivan.azurecr.io/mi-app:1.0.1
+          image: miappacrjoseivan.azurecr.io/mi-app:1.0.2
