@@ -9,7 +9,7 @@ function App() {
 
   return (
     <div>
-      <h1>TEST DEVOPS CON NAMESPACE V 1.0.2</h1>
+      <h1>TEST DEVOPS CON NAMESPACE V 1.0.3</h1>
     </div>
   )
 }
