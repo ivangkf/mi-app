@@ -4,9 +4,9 @@ metadata:
   name: mi-app
   namespace: mi-app
   labels:
-    app: mi-app
+    app: mi-app-lb
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: mi-app
@@ -17,6 +17,4 @@ spec:
     spec:
       containers:
         - name: mi-app
-          image: miappacrjoseivan.azurecr.io/mi-app:latest
-          ports:
-            - containerPort: 80
+          image: miappacrjoseivan.azurecr.io/mi-app:1.0.0
